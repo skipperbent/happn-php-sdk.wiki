@@ -38,76 +38,78 @@ client_id=FUE-idSEP-f7AqCyuMcPr2K-1iCIU_YlvK-M-im3c (as YYYYY)
 client_secret=brGoHSwZsPjJ-lBk0HqEXVtb3UFu-y5l_JcOjD-Ekv (as ZZZZZ)
 ```
 Happn has the following default scope:
-* achievement_type_read: GET /api/achievement_types/
-* countries_read: GET /api/countries/
-* language_read: GET /api/languages/
-* locale_read
-* pack_read
-* subscription_type_read
-* report_type_read
-* user_mode_read
-* notification_type_read: _GET /api/notification_types/ does not work_
-* search_user
-* all_user_read
-* all_image_read
-* user_device_create
-* user_device_read: GET /api/users/user_id/devices/
-* user_device_update
-* user_device_delete
-* user_position_read
-* user_position_update
-* user_notifications_read
-* user_poke_create
-* user_message_create
-* user_message_read
-* user_message_update
-* user_message_delete
-* user_image_create
-* user_image_read
-* user_image_update
-* user_image_delete
-* user_conversation_create
-* user_conversation_read
-* user_conversation_update
-* user_conversation_delete
-* user_order_create
-* user_order_read
-* user_order_update
-* user_applications_read
-* user_applications_update
-* user_applications_delete
-* user_blocked_read
-* user_blocked_create
-* user_blocked_delete
-* user_accepted_read
-* user_accepted_create
-* user_accepted_delete: _looks like one could revise his opinion, not as in the application_
-* user_rejected_read
-* user_rejected_create
-* user_rejected_delete
-* user_subscription_create
-* user_subscription_read
-* user_subscription_update
-* user_subscription_delete
-* user_achievement_create
-* user_achievement_read
-* user_achievement_update
-* user_achievement_delete
-* user_availability_create
-* user_availability_read
-* user_availability_update
-* user_availability_delete
-* user_social_create
-* user_social_read
-* user_social_update
-* user_social_delete
-* user_update
-* user_delete
-* user_read
-* user_report_read
-* user_report_create
-* user_report_update
-* user_report_delete
+```
+achievement_type_read      GET /api/achievement_types/
+countries_read             GET /api/countries/
+language_read              GET /api/languages/
+locale_read
+pack_read
+subscription_type_read
+report_type_read
+user_mode_read
+notification_type_read     _GET /api/notification_types/ does not work_
+search_user
+all_user_read
+all_image_read
+user_device_create
+user_device_read           GET /api/users/<user_id>/devices/
+user_device_update
+user_device_delete
+user_position_read
+user_position_update
+user_notifications_read
+user_poke_create
+user_message_create
+user_message_read
+user_message_update
+user_message_delete
+user_image_create
+user_image_read
+user_image_update
+user_image_delete
+user_conversation_create
+user_conversation_read
+user_conversation_update
+user_conversation_delete
+user_order_create
+user_order_read
+user_order_update
+user_applications_read
+user_applications_update
+user_applications_delete
+user_blocked_read
+user_blocked_create
+user_blocked_delete
+user_accepted_read
+user_accepted_create
+user_accepted_delete        _looks like one could revise his opinion, not as in the application_
+user_rejected_read
+user_rejected_create
+user_rejected_delete
+user_subscription_create
+user_subscription_read
+user_subscription_update
+user_subscription_delete
+user_achievement_create
+user_achievement_read
+user_achievement_update
+user_achievement_delete
+user_availability_create
+user_availability_read
+user_availability_update
+user_availability_delete
+user_social_create
+user_social_read
+user_social_update
+user_social_delete
+user_update
+user_delete
+user_read
+user_report_read
+user_report_create
+user_report_update
+user_report_delete
+```
 
 Request an access token and a refresh token from Happn:
 ```bash
