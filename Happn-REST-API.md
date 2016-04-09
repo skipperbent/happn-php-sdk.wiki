@@ -28,6 +28,9 @@ After the authentication dialog, your browser is redirected by Facebook to the H
 https://www.happn.com/en/#access_token=XXXXX&expires_in=5183805
 ```
 
+Token can be verified with:
+https://developers.facebook.com/tools/debug/accesstoken
+
 Use the returned Facebook access token XXXXX to authenticate with Happn, and keep in mind to check its expiration time (it is quite long, but not infinite).
 
 ### Access & refresh tokens
