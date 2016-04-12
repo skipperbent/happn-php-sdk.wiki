@@ -1,4 +1,8 @@
 # Happn REST API
+
+**A more recently updated description of the API could be find here:
+https://github.com/rickhousley/happn/wiki/Happn-REST-API - mfld-fr**
+
 ## Overview
 
 Current version: 19.1.0 (Android)
